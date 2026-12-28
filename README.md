@@ -356,3 +356,7 @@ Every sample ends on the end-of-text token, well before `--max-new 500`. They ar
 - [Architecture decision records](docs/adr/README.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
+
+## License
+
+[MIT](LICENSE). The SmolLM2-135M tokenizer and the reference outputs derived from that model in `tests/fixtures/smollm2/` are under the Apache License 2.0; see their [notice](tests/fixtures/smollm2/NOTICE.md).
